@@ -29,13 +29,11 @@ $${\color{#FFF000FF} ⊹₊ ˚‧︵‿₊୨୧₊‿︵‧ ˚ ₊⊹ }$$
 
 <details>
 <summary>$${\color{#FF0086FF} ★ \space ┊ \space ꩜ About \space Me \space ! \space ★ \space ┊ \space ꩜ }$$</summary>
-$${\color{#FFF000FF} ✦୧ \space 14 \space yr \space old \space ┈ \space FictionKin \space (๑>؂•̀๑) \space ! }$$
+$${\color{#FFF000FF} ✦୧ \space 13 \space - \space 15 \space yrs \space ┈ \space FictionKin \space (๑>؂•̀๑) \space ! }$$
 
 $${\color{#FFF000FF} ✦୧ \space Bigg \space Looey \space Kin \space (◍•ᴗ•◍) \space ! }$$
 
 $${\color{#FFF000FF} ✦୧ \space Favorite \space Color \space : \space Yellow \space (˙𐃷˙) \space ! }$$
-
-$${\color{#FFF000FF} ✦୧ \space Online \space often \space - \space usually \space by \space myself \space - \space sometimes \space with \space friends \space Oscar, \space (X)angel, \space and \space Cocoa \space or \space with \space my \space party \space (˶ᵔ ᗜ ᵔ˶) \space ! }$$
 
 $${\color{#FFF000FF} ✦୧ \space Main \space PT \space Server \space : \space Safe \space Server \space 1 \space ᵔ q ᵔ \space ! }$$
 
@@ -54,12 +52,9 @@ $${\color{#FFF000FF} ✦୧ \space Will \space purposefully \space NOT \space ma
 
 
 <details>
-<summary>$${\color{#00FDFF} ◟ \space 𑁯⚝ᰍ \space DNI's \space + \space IWC's \space / \space Boundaries \space ! \space 𑁯⚝ᰍ \space ◞ }$$</summary>
-$${\color{#FF0086FF} ꘩✿ \space Boundary \space : \space Idm \space LIGHT \space sexual \space jokes, \space kys/kms \space jokes, \space or \space slurs/curses \space - \space be \space wary \space w/ \space SH \space jokes \space . }$$
+<summary>$${\color{#00FDFF} ◟ \space 𑁯⚝ᰍ \space DNI's \space + \space IWC's \space / \space Boundaries \space ! \space 𑁯⚝ᰍ \space ◞ }$$</summary>$
 
-$${\color{#FF0086FF} ꘩✿ 20+ \space / \space 10- \space DNIUID \space . }$$
-
-$${\color{#FF0086FF} ꘩✿ 16+ \space IWC \space (13 \space - \space 15 \space preferably) \space ! }$$
+$${\color{#FF0086FF} ꘩✿ 18+ \space / \space 11- \space DNIUID \space . }$$
 
 $${\color{#FF0086FF} ꘩✿ Proshippers/Darkshippers \space DNIUD \space (Don't \space be \space loud \space and \space proud, \space and \space don't \space talk \space about \space it \space w/ \space me) \space . }$$
 
@@ -67,7 +62,7 @@ $${\color{#FF0086FF} ꘩✿ RolePlay \space Dni \space (uncomfortable \space - \
 
 $${\color{#FF0086FF} ꘩✿ Heaavily Relious \space , \space Religion \space Forcers \space , \space Religous \space Shamers \space IW(E)C \space (friends \space only \space topic \space - \space uncomfortable \space otherwise \space ) \space . }$$
 
-$${\color{#FF0086FF} ꘩✿ Supports\space of \space Trump \space , \space Predators/Map's \space , \space homophobes \space , \space etc. \space DNI \space . }$$
+$${\color{#FF0086FF} ꘩✿ Supporters \space of \space Trump \space , \space Predators/Map's \space , \space homophobes \space , \space etc. \space DNI \space . }$$
 
 $${\color{#FF0086FF} ꘩✿ People \space who \space fake \space mental \space illnesses/disorders \space DNI \space . }$$
 </details>
