@@ -91,7 +91,7 @@ $${\color{#00FDFF} ⊹-ꨄ \space Bugs \space / \space Repltiles \space (Animals
 
 ![534426589-7850b8b6-1ba0-45e0-8c35-3a7e2ee70bd6](https://github.com/user-attachments/assets/245e8415-4757-4c70-be99-49f5cb87add5)
 
-$${\color{#FF0086FF} hi \space xangel \space cocoa \space and \space oscar \space hii \space !}$$
+$${\color{#FF0086FF} hi \space sal \space hiii \space !}$$
 
 ![534418549-cb2ad4c3-38ba-4f17-94c0-73a5a4233866](https://github.com/user-attachments/assets/51b20af6-2703-462d-9cd5-9d7f27883253)
 
